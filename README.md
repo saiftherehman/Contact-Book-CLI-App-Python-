@@ -1,11 +1,11 @@
-# ** Contact Book CLI App (Python)**
+#  Contact Book CLI App (Python)
 
 A simple and beginner‑friendly **Command Line Interface (CLI)** application written in Python that allows users to **add**, **view**, and **search** contacts.  
 This project is perfect for learning basic Python concepts such as dictionaries, functions, loops, and user input handling.
 
 ---
 
-## ** Features**
+##  Features
 
 - **Add Contact**  
   Store a contact with name, phone number, and optional email.
@@ -21,7 +21,7 @@ This project is perfect for learning basic Python concepts such as dictionaries,
 
 ---
 
-## ** How It Works**
+##  How It Works
 
 The app stores contacts in a Python dictionary:
 
@@ -41,7 +41,7 @@ Each menu option calls a dedicated function:
 
 ---
 
-## ** Project Structure**
+##  Project Structure
 
 ```
 contact-book/
@@ -52,7 +52,7 @@ contact-book/
 
 ---
 
-## ** Code Review Summary**
+##  Code Review Summary
 
 Your code is **clean, functional, and bug‑free**.  
 All functions behave correctly, input handling is safe, and the loop logic is solid.
@@ -67,7 +67,7 @@ If you want, I can implement any of these enhancements.
 
 ---
 
-## ** Running the App**
+##  Running the App
 
 Make sure you have Python installed, then run:
 
@@ -88,7 +88,7 @@ Welcome to the Contact Book CLI App!
 
 ---
 
-## ** Example Usage**
+##  Example Usage
 
 ### Adding a Contact
 ```
@@ -118,7 +118,7 @@ Email: alex@mail.com
 
 ---
 
-## ** Future Enhancements**
+##  Future Enhancements
 
 - File storage (JSON/CSV)  
 - Update & delete contact options  
