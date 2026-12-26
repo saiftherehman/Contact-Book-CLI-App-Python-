@@ -124,3 +124,7 @@ Email: alex@mail.com
 - Update & delete contact options  
 - Input validation  
 - GUI version using Tkinter  
+
+## Licence
+
+MIT, see `LICENSE`. Copyright (c) 2026 saiftherehman.
